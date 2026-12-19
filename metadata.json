@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Don't just study more. Understand better. Upload textbooks to generate structured exam questions, layered explanations, interactive quizzes, and grounded AI tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
